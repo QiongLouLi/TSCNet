@@ -3,7 +3,7 @@
 This repository is the official implementation of the paper **TSCNet: A Trend–Seasonality Coupled Network for Efficient Multivariate Time Series Forecasting**.
 
 📄 This paper has been accepted by **IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS)**.
-🔗 Paper: [https://ieeexplore.ieee.org/abstract/document/11698844]
+🔗 Paper: [ScienceDirect](https://ieeexplore.ieee.org/abstract/document/11698844)
 
 ## Method Overview
 
@@ -54,16 +54,15 @@ These checkpoints can be used for direct evaluation or for reproducing the exper
 If you find this repository useful for your research, please consider citing our paper:
 
 ```bibtex
-@ARTICLE{11698844,
+@ARTICLE{li2026tscnet,
   author={Li, Ziqiong and Chai, Heyu and Liu, Xinru and Liu, Shengjun},
   journal={IEEE Transactions on Neural Networks and Learning Systems}, 
   title={TSCNet: A Trend–Seasonality Coupled Network for Efficient Multivariate Time Series Forecasting}, 
   year={2026},
   volume={},
   number={},
-  pages={1-14},
-  keywords={Modeling;Forecasting;Timing;Joining processes;Frequency;Sequences;Sequential analysis;Couplings;Low-pass filters;Transforms;Attention;frequency;Hilbert;phase;time series forecasting},
-  doi={10.1109/TNNLS.2026.3729311}}
+  pages={1-14}
+}
 ```
 
 ## Contact
